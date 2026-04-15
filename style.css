@@ -1,0 +1,90 @@
+/* GLOBAL */
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  margin: 0;
+  padding: 30px;
+  text-align: center;
+}
+
+/* SECTION */
+section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+  color: #2b5876;
+}
+
+/* FORM */
+form {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input {
+  padding: 12px;
+  width: 250px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2b5876;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 15px;
+  background: #2b5876;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4e4376;
+}
+
+/*error message*/
+#error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* RESULT CARD */
+#result {
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* FAVORITES */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: white;
+  margin: 5px auto;
+  padding: 10px;
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}

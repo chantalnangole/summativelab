@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section> 
+    <h1>Welcome to Wordly</h1> 
+    <p>
+      Wordly is an application which encourages you to expand your vocabulary by learning new words and searching for their meanings.<br>
+      To use Wordly, type in the word you want to search in the space below.
+    </p>
+  </section>
+
+  <h2>Search any Word</h2> 
+
+  
+  <form id="searchForm">
+    <input 
+      type="text" 
+      id="wordInput"
+      placeholder="Enter your word here..." 
+      required
+    >
+    <button type="submit">Search</button>
+  </form>
+
+  
+  <p id="error"></p>
+
+  <div id="result"></div>
+
+  <h3>Saved Words</h3>
+  <ul id="favorites"></ul>
+
+<script src="index.js"></script>
+
+</body>
+</html>
